@@ -4,7 +4,7 @@ description: Hides fake shops, list is generated from https://www.watchlist-inte
 homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 ---
 
-# generated on 2026-10-17
+# generated on 2026-10-24
 
 *://*.0el-preiswert-kaufen.de/*
 *://*.1-proof.cyou/*
@@ -83,6 +83,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.3d-printing.store/*
 *://*.3ddruckwerk.shop/*
 *://*.3dhexde.shop/*
+*://*.3mjrealestatellc.com/*
 *://*.3mobile.at/*
 *://*.3racingparts.com/*
 *://*.420keyz.top/*
@@ -126,6 +127,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.aaliencart.com/*
 *://*.aamorav.com/*
 *://*.aanecessary.shop/*
+*://*.aanhangwagen-dispack.com/*
 *://*.aantonerik.com/*
 *://*.aareallp.com/*
 *://*.aaronallen.top/*
@@ -576,6 +578,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ainhoaotegi.com/*
 *://*.ainorton.com/*
 *://*.aio-vita.com/*
+*://*.aiqxisqi.shop/*
 *://*.air-jordan4.com/*
 *://*.air-max.at/*
 *://*.air-profits.com/*
@@ -632,6 +635,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ak-army.com/*
 *://*.akarevents.com/*
 *://*.akcsales.xyz/*
+*://*.aken-mode-de.com/*
 *://*.akenor.com/*
 *://*.akerghly.com/*
 *://*.akikojette.com/*
@@ -642,6 +646,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.akkusaugerprada.de/*
 *://*.akkuschrauber-heinrich.net/*
 *://*.akkusnotebook.at/*
+*://*.aklassport.de/*
 *://*.akmcits.com/*
 *://*.akmedtan.com/*
 *://*.akronreia.com/*
@@ -909,6 +914,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.alpbeat.com/*
 *://*.alpen-leicht.de/*
 *://*.alpen-malerbetrieb.de/*
+*://*.alpen-vest.com/*
 *://*.alpenfaser.de/*
 *://*.alpenfluss.at/*
 *://*.alpenhoch.com/*
@@ -981,6 +987,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.altine.fr/*
 *://*.altitudek.com/*
 *://*.altituden.com/*
+*://*.altkoenig-recht.de/*
 *://*.altogelther.com/*
 *://*.altonaldana.com/*
 *://*.altotrailer.com/*
@@ -1017,6 +1024,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.amandahtucker.com/*
 *://*.amantesaragon.com/*
 *://*.amapbraf.shop/*
+*://*.amara-fiore.com/*
 *://*.amarol-amj.com/*
 *://*.amaxuan.com/*
 *://*.amaying.com/*
@@ -1231,6 +1239,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.anhaenger-gross.de/*
 *://*.anhaenger-von-thule.de/*
 *://*.anhaengercamp.com/*
+*://*.anhaengergeschenk.com/*
 *://*.anhaengerhandel-leipzig.com/*
 *://*.anhaengerhandel-leipziig.de/*
 *://*.anhaengerkauf24.com/*
@@ -1252,6 +1261,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.anhanger360.com/*
 *://*.anhangercenter.com/*
 *://*.anhangerdienst.com/*
+*://*.anhangerkreuter.com/*
 *://*.anhangermarkt.com/*
 *://*.anhangermaschinen.com/*
 *://*.anhangerplus.com/*
@@ -2538,7 +2548,6 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.bananakiiwi.com/*
 *://*.bandairctoy.com/*
 *://*.bandar.shop/*
-*://*.bandlundpartner.de/*
 *://*.bandwagonmergevogue.com/*
 *://*.banece.com/*
 *://*.bangooon.com/*
@@ -2748,6 +2757,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.baustellen-shop.com/*
 *://*.baustellenbedarfbillig.com/*
 *://*.baustellenbedarfrabatt.com/*
+*://*.baustoffekaufen.com/*
 *://*.baustoffestore.com/*
 *://*.baustoffstore.com/*
 *://*.baustoffwerkzeug.com/*
@@ -3109,6 +3119,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.beriuty.com/*
 *://*.berizen.com/*
 *://*.berk-designs.de/*
+*://*.berka-ausstattung.com/*
 *://*.berkler-anhanger.com/*
 *://*.berkler-maschinen.de/*
 *://*.berladod.com/*
@@ -4035,6 +4046,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.boldlowprice.com/*
 *://*.boldnests.com/*
 *://*.boldraiment.com/*
+*://*.boldsports.de/*
 *://*.bolenso.de/*
 *://*.bollskill.life/*
 *://*.boloen.top/*
@@ -4084,6 +4096,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.bootmuck.com/*
 *://*.bootovia.com/*
 *://*.bootsangelnde.com/*
+*://*.bootsausruestungshop.com/*
 *://*.bootsclearanus.com/*
 *://*.bootsde.com/*
 *://*.bootseur.com/*
@@ -4382,6 +4395,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.brighttalentpro.online/*
 *://*.brightter-fld.com/*
 *://*.brightwayv.com/*
+*://*.brigitte-wien.at/*
 *://*.brigittebayr.de/*
 *://*.brikebrain.digital/*
 *://*.brilliant-blazers.net/*
@@ -4599,6 +4613,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.bunterstil.com/*
 *://*.buntewarenwelt.com/*
 *://*.buntfleckshop.shop/*
+*://*.buntnaturfamilie.com/*
 *://*.burgmoebel.de/*
 *://*.buriayre.com/*
 *://*.buristo.de/*
@@ -5244,6 +5259,8 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.cellbee.shop/*
 *://*.cellelieve.com/*
 *://*.cellphonelocation.net/*
+*://*.cellumove-de.com/*
+*://*.cellumove.de/*
 *://*.celluweg.de/*
 *://*.celmak.de/*
 *://*.celomarket.com/*
@@ -5255,12 +5272,14 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.cementextool.com/*
 *://*.cenatrix.com/*
 *://*.cendura.de/*
+*://*.cendurashop.com/*
 *://*.centahah.de/*
 *://*.centebing.com/*
 *://*.center-albert.de/*
 *://*.center-staubsauger.de/*
 *://*.centigradey.com/*
 *://*.centogx.io/*
+*://*.centraltradingshop.com/*
 *://*.centralvalencia.es/*
 *://*.centrsales.com/*
 *://*.centsyshop.com/*
@@ -6569,6 +6588,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ctrlerly.com/*
 *://*.cuaishop.com/*
 *://*.cuaver.com/*
+*://*.cube-network.net/*
 *://*.cube-real.com/*
 *://*.cubeaustria.com/*
 *://*.cubedarts.shop/*
@@ -6771,6 +6791,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.dalilincase.com/*
 *://*.dalkatvf.com/*
 *://*.dalmatinac.de/*
+*://*.dalmorique.com/*
 *://*.dalmory.com/*
 *://*.dalnicka.cz/*
 *://*.dam-autoshop.com/*
@@ -7107,6 +7128,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.deftcrafts.com/*
 *://*.deftdream.com/*
 *://*.defuserdefense.com/*
+*://*.defxwanw.shop/*
 *://*.degartenfreizeit.com/*
 *://*.degartenland.com/*
 *://*.degartenlebens.com/*
@@ -7187,6 +7209,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.dekarikatur.shop/*
 *://*.dekkerstrans.com/*
 *://*.dekkertransport.com/*
+*://*.deko-traum.shop/*
 *://*.dekoartikelrabatt.de/*
 *://*.dekobloomhome.com/*
 *://*.dekoobjektrabatt.com/*
@@ -7242,6 +7265,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.deluxevillefx.com/*
 *://*.deluxio.de/*
 *://*.deluxo.ch/*
+*://*.delvaxor.shop/*
 *://*.delvinusr.com/*
 *://*.demababy.de/*
 *://*.demadeal.com/*
@@ -7448,6 +7472,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.deutsche-backwaren-manufaktur.com/*
 *://*.deutsche-bit.de/*
 *://*.deutsche-group.org/*
+*://*.deutsche-technologie.com/*
 *://*.deutsche-wurst-manufaktur.com/*
 *://*.deutschebapotheke.net/*
 *://*.deutschecapitals.com/*
@@ -7459,6 +7484,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.deutschersammlerschatz.com/*
 *://*.deutsches-gut.de/*
 *://*.deutscheschonheit.de/*
+*://*.deutschesholzwerk.de/*
 *://*.deutschfollowup.cc/*
 *://*.deutschgeschenkfest.com/*
 *://*.deutschla.de/*
@@ -7577,6 +7603,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.diegeotechniker.at/*
 *://*.diegoladano.com/*
 *://*.diehamburgerplattenfirma.de/*
+*://*.diehl-lagerbestand.net/*
 *://*.diehl-partner.com/*
 *://*.dieholzmoebelmacher.de/*
 *://*.dieholzschmiede.at/*
@@ -7840,6 +7867,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.dnnbagley.com/*
 *://*.dnoblejasm.com/*
 *://*.dnvng.shop/*
+*://*.doallerer.com/*
 *://*.doc-hygiene.de/*
 *://*.dockersosterreich.at/*
 *://*.dockhorn.at/*
@@ -8134,6 +8162,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.driveeliteparts.com/*
 *://*.drivegoodwheels.com/*
 *://*.driveguess.com/*
+*://*.drivenol.com/*
 *://*.drivesafeo.com/*
 *://*.drivescontrolmarket.com/*
 *://*.drkuzbari.at/*
@@ -8222,6 +8251,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.dubarrydeutschland.de/*
 *://*.dubarryosterreich.com/*
 *://*.dubstickers.de/*
+*://*.duellerer.com/*
 *://*.duengme.shop/*
 *://*.duengmede.shop/*
 *://*.duft-blumen.de/*
@@ -8262,6 +8292,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.durabletoolhouse.com/*
 *://*.durabletoolspace.com/*
 *://*.durancede.shop/*
+*://*.durapen.shop/*
 *://*.durationh.com/*
 *://*.durchschaubar.at/*
 *://*.durona.de/*
@@ -8380,6 +8411,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.easy-oel.de/*
 *://*.easy-rezeptfrei.de/*
 *://*.easybouteque.com/*
+*://*.easyconvenient.com/*
 *://*.easycosmtcs.com/*
 *://*.easycrypto4u.com/*
 *://*.easyeveryca.com/*
@@ -8426,9 +8458,12 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ebikeprofi24.de/*
 *://*.ebikesgeschaft.com/*
 *://*.ebikesshopsales.com/*
+*://*.ebikeszubehor.com/*
 *://*.ebiketeilekauf.com/*
 *://*.ebiketeileverkaufe.com/*
+*://*.ebiketeilewelt.com/*
 *://*.ebikezeit-fahrrad.de/*
+*://*.ebikezubehorkauf.com/*
 *://*.ebiribiri.com/*
 *://*.ebisushijo.com/*
 *://*.eblattholz.com/*
@@ -8624,6 +8659,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.egotoolshop.com/*
 *://*.egrupoagil.com/*
 *://*.egscap.com/*
+*://*.egvja.shop/*
 *://*.egw-best.nl/*
 *://*.eheringede.com/*
 *://*.ehfzhepg.shop/*
@@ -8659,6 +8695,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.einkommens.club/*
 *://*.einrichtenjetzt.com/*
 *://*.einrichtkueche.com/*
+*://*.einstefeg.shop/*
 *://*.eintracht-fechten.de/*
 *://*.eintrachtfrankfurttrikots.de/*
 *://*.einzigartigehaustiere.com/*
@@ -8790,6 +8827,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.elektro-pigo.com/*
 *://*.elektro-soforthilfe.at/*
 *://*.elektrodomus.de/*
+*://*.elektrofahrrad24deshop.com/*
 *://*.elektrogeraterabatt.com/*
 *://*.elektrohandel-schmidt.com/*
 *://*.elektrohandel-wagner.de/*
@@ -9001,6 +9039,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.enantboutique.com/*
 *://*.enapr.de/*
 *://*.enaro-handel.de/*
+*://*.enasd.shop/*
 *://*.enblinvest.com/*
 *://*.encantadori.com/*
 *://*.encephalo.top/*
@@ -9406,6 +9445,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.eurlogistic.com/*
 *://*.eurltddiffusion.com/*
 *://*.euro-cash-finance.com/*
+*://*.euro-container.com/*
 *://*.euro-garten.com/*
 *://*.euro-markt.at/*
 *://*.euro-nics-deutschland.com/*
@@ -9735,6 +9775,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.fahlenberg-kran.at/*
 *://*.fahnen-koessinger.shop/*
 *://*.fahrrad-discount24.de/*
+*://*.fahrrad-handel.com/*
 *://*.fahrrad-komponenten.com/*
 *://*.fahrrad-moltisanti.com/*
 *://*.fahrrad-sparwelt.de/*
@@ -10160,6 +10201,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.feinelebensmittel.com/*
 *://*.feinkaufshop.com/*
 *://*.feinkleidung.com/*
+*://*.feinkostkontor.de/*
 *://*.feinkostwines.com/*
 *://*.feinstrumpfhosenneu.com/*
 *://*.feintoll.de/*
@@ -10227,6 +10269,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ferfi-patika.com/*
 *://*.fergatex.io/*
 *://*.ferienhaeuser-porec.de/*
+*://*.ferienhaus-check.com/*
 *://*.ferienhaus-gertrud.at/*
 *://*.ferienhausexperten.co/*
 *://*.ferienhauspartner.co/*
@@ -10279,6 +10322,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.feuerwehr-vehlen.de/*
 *://*.fewelectric.com/*
 *://*.fewleadca.com/*
+*://*.fewo-berghuetten.de/*
 *://*.fewo-center.com/*
 *://*.fewo-experten.com/*
 *://*.fewo-fiedler.de/*
@@ -10592,6 +10636,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.fitouthometool.com/*
 *://*.fitoutusabroad.com/*
 *://*.fitoutusoffice.com/*
+*://*.fitpaws-it.com/*
 *://*.fitpeakstore.com/*
 *://*.fitpro-shop.de/*
 *://*.fits-training.de/*
@@ -10642,6 +10687,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.flairbytes.de/*
 *://*.flaireberlin.com/*
 *://*.flairlinefriseureinrichtung.shop/*
+*://*.flaixclean.com/*
 *://*.flakaumo.com/*
 *://*.flamingo-de.com/*
 *://*.flammenfreude.com/*
@@ -10799,6 +10845,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.fohlers.de/*
 *://*.foilballoons-shop.com/*
 *://*.foisge.com/*
+*://*.fokjvg.shop/*
 *://*.fokoomall.com/*
 *://*.foktu.shop/*
 *://*.fokus-auf-deutschland.click/*
@@ -11236,6 +11283,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.furbagsway.shop/*
 *://*.furdielandwirtschaft.com/*
 *://*.furnidays.de/*
+*://*.furniinspired.com/*
 *://*.furnishdwell.com/*
 *://*.furnishfinds.com/*
 *://*.furnishing-sale.com/*
@@ -11754,6 +11802,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.gastroundkitchen.com/*
 *://*.gastryner.com/*
 *://*.gate3londonuk.com/*
+*://*.gatefundbank.com/*
 *://*.gatomallde.shop/*
 *://*.gatticlub.com/*
 *://*.gausbuy.com/*
@@ -12364,6 +12413,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.gnatsion.top/*
 *://*.gnfse.shop/*
 *://*.gnoce.com/*
+*://*.gnoce.de/*
 *://*.gnope.com/*
 *://*.gnstigemedikamenteonlinekaufen.com/*
 *://*.gnstores.shop/*
@@ -13301,6 +13351,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.hats-storeofficial.com/*
 *://*.hattal.top/*
 *://*.haufeltd.com/*
+*://*.hauke-verteilung.com/*
 *://*.haulageproduct.com/*
 *://*.hauntedhousehaven.com/*
 *://*.hauptstadtmarkt.com/*
@@ -13314,6 +13365,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.haus-wein.com/*
 *://*.haus-winterfeld.de/*
 *://*.hausannette.de/*
+*://*.hausboot4you.de/*
 *://*.hausbulle.de/*
 *://*.hausdampf.com/*
 *://*.hausderschonheit-de.store/*
@@ -13344,6 +13396,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.hausofmode.de/*
 *://*.hausofvedashop.com/*
 *://*.hausonline24.com/*
+*://*.hauspellets.de/*
 *://*.hausprodukte.shop/*
 *://*.hausprodukte.store/*
 *://*.hausprofisystem.com/*
@@ -13443,6 +13496,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.heaterlux.shop/*
 *://*.heaterprox.com/*
 *://*.heatersairpurifiers.com/*
+*://*.heathoody.de/*
 *://*.heatingdevicesshop.com/*
 *://*.heatingtool.com/*
 *://*.heatkraft.shop/*
@@ -13490,6 +13544,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.heim-geschafts.com/*
 *://*.heim-tools.de/*
 *://*.heim-tools.net/*
+*://*.heimarbeit.top/*
 *://*.heimat-haft.de/*
 *://*.heimat-stil.com/*
 *://*.heimatdeals.de/*
@@ -13523,6 +13578,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.heimwerkzeugesde.com/*
 *://*.heimwerkzeugladen.com/*
 *://*.heine-reifen.com/*
+*://*.heineoutlet.com/*
 *://*.heinkelmasch.de/*
 *://*.heinrich-baumarkt.com/*
 *://*.heinrich-handel.com/*
@@ -13670,6 +13726,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.hellyhansendeutschland.com/*
 *://*.hellyhansenoutletcanada.com/*
 *://*.hellymoon.de/*
+*://*.helmerbrennholzgbr.de/*
 *://*.helmetaccessoriesstore.com/*
 *://*.helmetscycle.com/*
 *://*.helmetsmet.com/*
@@ -14075,6 +14132,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.hollisteronline-shop.at/*
 *://*.hollistershopsk.sk/*
 *://*.hollylollies.com/*
+*://*.hollzhausenug.de/*
 *://*.holmegaardshop.com/*
 *://*.holmesbrothersde.shop/*
 *://*.holmric-spedition.com/*
@@ -14153,6 +14211,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.homeambella.com/*
 *://*.homeappliance-pro.com/*
 *://*.homeaytm.com/*
+*://*.homebasestore.shop/*
 *://*.homeblissonline.com/*
 *://*.homecatalog.shop/*
 *://*.homechelsea.com/*
@@ -14822,6 +14881,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ielectronera.com/*
 *://*.iemakluck.com/*
 *://*.iesuu.com/*
+*://*.ietcpktb.shop/*
 *://*.ifanze.net/*
 *://*.ifashionwear.com/*
 *://*.ifbgyxpnr.top/*
@@ -15099,6 +15159,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.insolvenz-verkauf.net/*
 *://*.insolvenzrecht-rick.de/*
 *://*.insolvenzrecht-rieger.de/*
+*://*.insolvenzverwalter-frenzel.de/*
 *://*.inspectionk.com/*
 *://*.inspectiony.com/*
 *://*.inspirasikus.com/*
@@ -15132,6 +15193,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.instintlink.net/*
 *://*.institutem.com/*
 *://*.instocks.shop/*
+*://*.instrklang.com/*
 *://*.instructionk.com/*
 *://*.instructionsltd.com/*
 *://*.instrumentak.com/*
@@ -15254,6 +15316,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ipcailud.com/*
 *://*.iphonelounge.de/*
 *://*.iphonexsmaxprice.xyz/*
+*://*.ipicosports.de/*
 *://*.ipicplian.top/*
 *://*.ipillstore.net/*
 *://*.ipokerword.com/*
@@ -15777,6 +15840,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.journeycotton.com/*
 *://*.jouwdroom.com/*
 *://*.jovnm.top/*
+*://*.joya--schuhe.com/*
 *://*.joyaschuhewien.com/*
 *://*.joybreinstrup.com/*
 *://*.joycap.net/*
@@ -15951,6 +16015,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.kaffeealternative.de/*
 *://*.kaffeeangebote.com/*
 *://*.kaffeedeckel.de/*
+*://*.kaffeeexperte.com/*
 *://*.kaffeefeinkostdrinks.com/*
 *://*.kaffeemacher.shop/*
 *://*.kaffeemaschinebillig.com/*
@@ -16023,6 +16088,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.kaminholzgmbh.com/*
 *://*.kaminholzholzofen.de/*
 *://*.kaminj.top/*
+*://*.kaminofenhandel.com/*
 *://*.kaminoland.de/*
 *://*.kamlily.com/*
 *://*.kammerjaeger-fischer.de/*
@@ -16153,6 +16219,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.katrin-hugenberg.shop/*
 *://*.katrinawcares.com/*
 *://*.katzenberger-autoreifen.com/*
+*://*.katzenliebling.com/*
 *://*.katzenmarke.at/*
 *://*.katzenweltde.com/*
 *://*.katzenweltde.de/*
@@ -16225,6 +16292,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.kbavliv.com/*
 *://*.kbcshop.shop/*
 *://*.kbetake.com/*
+*://*.kbg-beratung.de/*
 *://*.kbnlogistics.com/*
 *://*.kbs-kanzlei.de/*
 *://*.kbs-management.cc/*
@@ -16700,6 +16768,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.klingshandel.de/*
 *://*.klirol.com/*
 *://*.kllfnauu.shop/*
+*://*.klm-personal.net/*
 *://*.kloess-dental.shop/*
 *://*.klonl.shop/*
 *://*.klots.shop/*
@@ -16822,6 +16891,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.koenigssee-uhrmanufaktur.de/*
 *://*.koenigsthal.de/*
 *://*.koenigzeit.co/*
+*://*.koerbchen-wieno.shop/*
 *://*.kofireisen.com/*
 *://*.kofitnessd.top/*
 *://*.kogenheimholz.com/*
@@ -17020,6 +17090,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ks-baumarkt.com/*
 *://*.ksecass.com/*
 *://*.kshakeshc.com/*
+*://*.kshmzyey.shop/*
 *://*.ksi-markets.com/*
 *://*.ksjq.shop/*
 *://*.ksruidafei.com/*
@@ -17028,6 +17099,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ktestmbc.com/*
 *://*.ktexpm.com/*
 *://*.ktkfcase.com/*
+*://*.ktmfahrrad.com/*
 *://*.ktmoutlet.at/*
 *://*.ktontools.com/*
 *://*.ktriple.com/*
@@ -17067,6 +17139,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.kuhlmann-rechtsanwaelte.net/*
 *://*.kuhlmannbekleidung.de/*
 *://*.kuhschelhof.de/*
+*://*.kuk-kaffee.de/*
 *://*.kukkabutikc.com/*
 *://*.kukulade.de/*
 *://*.kulako.com/*
@@ -17632,6 +17705,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.lekarnaslo.com/*
 *://*.lekisports.com/*
 *://*.lekiweb.com/*
+*://*.leklnqlzv.shop/*
 *://*.lektn.com/*
 *://*.lektp.com/*
 *://*.lektromak.com/*
@@ -17686,6 +17760,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.leoswc.com/*
 *://*.lepapierz.top/*
 *://*.lerenyuki.com/*
+*://*.lernbeutel.com/*
 *://*.lernenalltagsaiten.com/*
 *://*.lernerei.at/*
 *://*.lertins.de/*
@@ -18156,6 +18231,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.loakeschuhe.com/*
 *://*.loakeschweiz.net/*
 *://*.loaspool.de/*
+*://*.loberon-official.com/*
 *://*.locajardin.com/*
 *://*.localdealservices.com/*
 *://*.localilyy.com/*
@@ -18333,6 +18409,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.loveladiesaccessories.com/*
 *://*.loveladywearpro.com/*
 *://*.lovelierscent.com/*
+*://*.lovellaa.com/*
 *://*.lovelydish.online/*
 *://*.lovelygen.com/*
 *://*.lovelyhouseware.com/*
@@ -18518,6 +18595,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.lumentes.com/*
 *://*.lumesdesign.com/*
 *://*.lumetrix-ai.com/*
+*://*.lumieretravels.com/*
 *://*.lumifie.de/*
 *://*.luminabelles.com/*
 *://*.luminairedeals.com/*
@@ -18546,6 +18624,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.lunaseacoffees.com/*
 *://*.lundhagsdeutschland.com/*
 *://*.lune-mode.com/*
+*://*.luner-boutique.com/*
 *://*.lunestedter-gewerbeverein.de/*
 *://*.lunevio.com/*
 *://*.lungauphysio.at/*
@@ -18657,6 +18736,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.m-burtscher.at/*
 *://*.m-lounge-germany.de/*
 *://*.m3-campus.de/*
+*://*.m3mars.io/*
 *://*.ma-parapharmacie-fr.net/*
 *://*.maaapsale.shop/*
 *://*.maahizon.com/*
@@ -18664,11 +18744,13 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.maapstore.shop/*
 *://*.maas-autoreifen.com/*
 *://*.maatfusion.com/*
+*://*.maatil.com/*
 *://*.macdicbi.com/*
 *://*.mach-finca-urlaub.com/*
 *://*.mach-mallorca-urlaub.com/*
 *://*.machadooo.de/*
 *://*.machinejardinash.fr/*
+*://*.machinery-technologyeuropeltd.de/*
 *://*.machinerypartsmarket.com/*
 *://*.machinetoolhome.com/*
 *://*.machinty.top/*
@@ -18704,6 +18786,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.madison-fashion.com/*
 *://*.madmuscles.com/*
 *://*.madridno94.com/*
+*://*.maeandrose.de/*
 *://*.maeauto.space/*
 *://*.maeloveo.com/*
 *://*.maennerexpress.info/*
@@ -19068,6 +19151,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.marshallaudio-eu.top/*
 *://*.marsmann-garten.de/*
 *://*.marstenwear.com/*
+*://*.marta-gmbh.com/*
 *://*.marta-paul.shop/*
 *://*.marta-paulbuy.shop/*
 *://*.martasduplex.com/*
@@ -19137,6 +19221,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.matejkohotelkrakow.com/*
 *://*.matenor.fr/*
 *://*.materialbearbeitung.com/*
+*://*.maternitybabyworld.com/*
 *://*.maternityhip.com/*
 *://*.maternitypractical.com/*
 *://*.mathe-chilled.at/*
@@ -19203,6 +19288,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.maxuptrade.org/*
 *://*.maxvela.shop/*
 *://*.maxwellwilliamshop.com/*
+*://*.maxx-prijevoz.com/*
 *://*.may-autoreifen.com/*
 *://*.mayabenowitz.com/*
 *://*.mayabi-deutschland.com/*
@@ -19243,7 +19329,6 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.mbh-container.de/*
 *://*.mbheelso.com/*
 *://*.mbkauf.com/*
-*://*.mbkauf.shop/*
 *://*.mbookmy.com/*
 *://*.mbt-logistic.com/*
 *://*.mbtaustria.at/*
@@ -19328,6 +19413,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.medicnfousa.top/*
 *://*.medicom-toys.com/*
 *://*.medics-shop.net/*
+*://*.medicubes.at/*
 *://*.mediexpress-de.com/*
 *://*.mediglanz.com/*
 *://*.mediglanz.de/*
@@ -19357,6 +19443,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.medshopcpl.com/*
 *://*.medsi.fr/*
 *://*.medsinfoshop.com/*
+*://*.medymarkt.live/*
 *://*.medzrezeptfrei.com/*
 *://*.meefard.com/*
 *://*.meer-trends.de/*
@@ -19435,6 +19522,8 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.meine-ledertaschen.de/*
 *://*.meinearbeitsschuhe.com/*
 *://*.meinedirndl.com/*
+*://*.meinedleweine.com/*
+*://*.meineebike.shop/*
 *://*.meinefototassen.shop/*
 *://*.meinefototassende.shop/*
 *://*.meinehilfe.at/*
@@ -19626,6 +19715,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.mermaidmedia.de/*
 *://*.mermiss.com/*
 *://*.mernesberlin.com/*
+*://*.merovelia.com/*
 *://*.merovia.de/*
 *://*.meroycollection.store/*
 *://*.merrachi-de.com/*
@@ -19658,6 +19748,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.meshzss.com/*
 *://*.mespetiteschimeres.fr/*
 *://*.messara-kreta.de/*
+*://*.messenwahlwerkstatt.com/*
 *://*.messer-online-de.com/*
 *://*.messer-onsaleshop.com/*
 *://*.messershop24.com/*
@@ -19724,6 +19815,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.mhpa.net/*
 *://*.mhrauto-industrie.com/*
 *://*.mhrftnmh.shop/*
+*://*.mhwuijet.shop/*
 *://*.mi-tische.de/*
 *://*.mia-boutique.uk/*
 *://*.mia-modehaus.ch/*
@@ -20054,6 +20146,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.mobel-wahls.shop/*
 *://*.mobel-welt.com/*
 *://*.mobelauslaufde.com/*
+*://*.mobelbett.com/*
 *://*.mobelgeschaft-neu.com/*
 *://*.mobelgeschaftneu.com/*
 *://*.mobelmagie.com/*
@@ -20089,6 +20182,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.modandh.com/*
 *://*.modanoma.com/*
 *://*.modaso.store/*
+*://*.modautlet.com/*
 *://*.modbrix.shop/*
 *://*.mode-becker.com/*
 *://*.mode-boutiek.com/*
@@ -20247,6 +20341,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.moebeldiscount24.com/*
 *://*.moebelgutlager.com/*
 *://*.moebelkick.de/*
+*://*.moebellagerhaus.com/*
 *://*.moebelonline24.com/*
 *://*.moebelpunkt.com/*
 *://*.moebelstil.com/*
@@ -20448,6 +20543,8 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.motelamiio-online.com/*
 *://*.motelamiio-sale.com/*
 *://*.motelamiioofficial.com/*
+*://*.motelamiiosales.shop/*
+*://*.motelamiiostores.shop/*
 *://*.motelmio.shop/*
 *://*.motiontoure.top/*
 *://*.motiontutsr.com/*
@@ -20681,6 +20778,9 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.musicusstore.com/*
 *://*.musicworldde.com/*
 *://*.musik-laden.com/*
+*://*.musik-zubehoerwerk.com/*
+*://*.musikbuch-noten.com/*
+*://*.musikfunke.com/*
 *://*.musikgarage.com/*
 *://*.musikgearhub.com/*
 *://*.musikgermany.com/*
@@ -20768,6 +20868,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.myclubwell.store/*
 *://*.mycoinde.cc/*
 *://*.mycomfortattire.com/*
+*://*.mycosmeticshop.de/*
 *://*.mycupofteababyde.shop/*
 *://*.mydailys.de/*
 *://*.mydepartmentstore.shop/*
@@ -20870,6 +20971,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.myulcgga.shop/*
 *://*.myvesperbox.shop/*
 *://*.myvesperboxde.shop/*
+*://*.myvitaminversand.shop/*
 *://*.myweststein.com/*
 *://*.mywhomeofficial.com/*
 *://*.mywonderfy.com/*
@@ -20981,6 +21083,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.natura-zuda.de/*
 *://*.naturabenteuer.com/*
 *://*.naturacare360.com/*
+*://*.naturaflame.com/*
 *://*.naturalhatu-shop.com/*
 *://*.naturalhavalandirma.com/*
 *://*.naturallyh.com/*
@@ -21076,6 +21179,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.nederlandse-apotheek.com/*
 *://*.needdom.top/*
 *://*.needitor.xyz/*
+*://*.needohs.at/*
 *://*.needsary.com/*
 *://*.needtohike.com/*
 *://*.needtoknit.com/*
@@ -21188,6 +21292,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.neuesverbe.co/*
 *://*.neueszuhausehaustiere.de/*
 *://*.neuetierfutter.com/*
+*://*.neuetraktor.com/*
 *://*.neuetraxxas.de/*
 *://*.neueverkauf.store/*
 *://*.neuewohnaccessoires.de/*
@@ -21951,6 +22056,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.odenkik.com/*
 *://*.odestoe.com/*
 *://*.odifable.com/*
+*://*.odins-hall.de/*
 *://*.odiom-sunglasses.com/*
 *://*.odrdanaee.shop/*
 *://*.odyssey-labs.com/*
@@ -22585,6 +22691,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.opholzimpexgmbh.com/*
 *://*.opimik.com/*
 *://*.opkjobsmcqs.shop/*
+*://*.oplfer.com/*
 *://*.oplire.com/*
 *://*.opongo.shop/*
 *://*.opotrips.com/*
@@ -22694,6 +22801,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ordinarlim.com/*
 *://*.ordinaryh.com/*
 *://*.ordinaryi.com/*
+*://*.ordnungdesigntisch.com/*
 *://*.ordnungpro.com/*
 *://*.ordtic.top/*
 *://*.oreahome.de/*
@@ -22737,6 +22845,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.orlidelo.com/*
 *://*.ornamentli.com/*
 *://*.ornamenttoy.com/*
+*://*.orologicasa.shop/*
 *://*.orrebol.com/*
 *://*.ortexgruppe.com/*
 *://*.ortexgruppepros.com/*
@@ -22950,6 +23059,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.outdoorstudio1973.store/*
 *://*.outdoorsusrealm.com/*
 *://*.outdoorusoffer.com/*
+*://*.outdoorvoriax.com/*
 *://*.outdoorwarenhaus.com/*
 *://*.outdoorzelte.com/*
 *://*.outerwearvip.com/*
@@ -23424,6 +23534,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.pcoemgerm.com/*
 *://*.pcpartsvendor.com/*
 *://*.pcsada.com/*
+*://*.pd-personal.net/*
 *://*.pd99.cc/*
 *://*.pddmeshop.com/*
 *://*.pdealroom.com/*
@@ -23435,6 +23546,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.pdfhouse.com/*
 *://*.pdfleader.com/*
 *://*.pdfmaster.app/*
+*://*.pdgbcfe.shop/*
 *://*.pdkosmetik.de/*
 *://*.pdomotech.com/*
 *://*.peacefulexitsworldwide.org/*
@@ -23599,6 +23711,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.persol-usa.com/*
 *://*.persol.at/*
 *://*.persolabs.org/*
+*://*.persoliebe.com/*
 *://*.personal-expert.com/*
 *://*.personal84.shop/*
 *://*.personalhygienesale.com/*
@@ -23692,6 +23805,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.pflanzbedarfsladen.com/*
 *://*.pflanzen-de.com/*
 *://*.pflanzenoeldiesel.de/*
+*://*.pflanzenshop-de.com/*
 *://*.pflanzensoftware.de/*
 *://*.pflanzsinn.com/*
 *://*.pflegedienstrechner.de/*
@@ -24071,6 +24185,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.pnulf.com/*
 *://*.pnuvelbar-ai.com/*
 *://*.pnuvelbar-ai.org/*
+*://*.pnwytmgs.shop/*
 *://*.pnzietbd.shop/*
 *://*.poalarhealth.com/*
 *://*.poarthy.com/*
@@ -24323,6 +24438,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.praxwelt.com/*
 *://*.prdictorehad.com/*
 *://*.preachmomen.com/*
+*://*.prearrlvalsupguststay.com/*
 *://*.precidion.com/*
 *://*.preciosnero.com/*
 *://*.precioustreasuresdeutschland.com/*
@@ -24363,6 +24479,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.premiumfinancesolutionsltd.com/*
 *://*.premiumfunds.com/*
 *://*.premiummatten.shop/*
+*://*.premiummusicsupply.com/*
 *://*.premiumnovo.com/*
 *://*.premiumpillservice.com/*
 *://*.premiumpowertec.com/*
@@ -24451,6 +24568,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.princelywelpenhaus.de/*
 *://*.princessri.com/*
 *://*.prinsale.com/*
+*://*.print-1.com/*
 *://*.print21.shop/*
 *://*.print21de.shop/*
 *://*.printed-paintings.shop/*
@@ -24563,6 +24681,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.profiwerkstattshop.com/*
 *://*.profiwerkzeug24.com/*
 *://*.profiwerkzeugdepot.com/*
+*://*.profiwerkzeugmarkt.com/*
 *://*.profiwerkzeugonline.com/*
 *://*.profiyard.de/*
 *://*.profstball.com/*
@@ -24576,6 +24695,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.proinvestmentmarket.com/*
 *://*.projectpeva.org/*
 *://*.projectreadytools.com/*
+*://*.projektkonnekt.com/*
 *://*.prokitchen-tools.com/*
 *://*.prokitchenwaresupply.com/*
 *://*.prokow.at/*
@@ -25913,6 +26033,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.rhkqlrg.com/*
 *://*.rhnzo.top/*
 *://*.rhodeshotel24.com/*
+*://*.rhonetal-energieholz.com/*
 *://*.rhs-versand.de/*
 *://*.rhurhu.com/*
 *://*.rhythmrollca.com/*
@@ -25984,6 +26105,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.riekerschuheoutlet.com/*
 *://*.riendamiga.es/*
 *://*.rifleoptimal.com/*
+*://*.rigebnqe.shop/*
 *://*.rigginghardwareshop.com/*
 *://*.rightie.xyz/*
 *://*.rigmorkarlsen.com/*
@@ -26059,6 +26181,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.rjmiljmv.shop/*
 *://*.rjobido.com/*
 *://*.rjulfinb.com/*
+*://*.rk-beratungsgesellschaft.de/*
 *://*.rkalpweb.com/*
 *://*.rkase.com/*
 *://*.rkorteo.com/*
@@ -26966,6 +27089,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.saubereszuhause.shop/*
 *://*.saubereszuhausede.shop/*
 *://*.sauberlaufmattende.shop/*
+*://*.sauberrein.com/*
 *://*.saucony-deutschland.com/*
 *://*.saucony-laufschuhe-deutschland.com/*
 *://*.saucony-osterreich.com/*
@@ -27119,6 +27243,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.schlussmit.at/*
 *://*.schmahl-gartengeraete.com/*
 *://*.schmahl-gartengeraete.de/*
+*://*.schmeckenkaufen.de/*
 *://*.schmerz-stopper.de/*
 *://*.schmid-autoreifen.com/*
 *://*.schmid-rechtsanwaelte.de/*
@@ -27295,6 +27420,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.schwestertanja.com/*
 *://*.schwfoto.com/*
 *://*.schwiha.ai/*
+*://*.schwimmbadwelt.com/*
 *://*.schwimmschuh.com/*
 *://*.sciencefactoryshop.de/*
 *://*.scientificw.com/*
@@ -27304,6 +27430,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.scimonge.com/*
 *://*.sclothesbrand.com/*
 *://*.scoer.shop/*
+*://*.scontainer-logististikgmbh.de/*
 *://*.scooga.at/*
 *://*.scoomo.at/*
 *://*.scooterboardwelt.com/*
@@ -27341,6 +27468,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.sdhguy.com/*
 *://*.sdhzdislavice.cz/*
 *://*.sdjiy.shop/*
+*://*.sdjqepyr.shop/*
 *://*.sdk-transport.com/*
 *://*.sdmndpkrec.com/*
 *://*.se-sthqntm-64.com/*
@@ -27408,6 +27536,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.seelina.com/*
 *://*.seepalm.de/*
 *://*.seeslotg.com/*
+*://*.seewaren.com/*
 *://*.seewinklermaeher.at/*
 *://*.sefitoys.com/*
 *://*.sefmgift.com/*
@@ -27432,6 +27561,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.seigesund.top/*
 *://*.seigneurin.fr/*
 *://*.seikouhr.de/*
+*://*.seilzu.com/*
 *://*.seirzvxn.shop/*
 *://*.seiteeintragen.com/*
 *://*.sek-estate.com/*
@@ -28081,6 +28211,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.sichersparen.com/*
 *://*.sideershop.com/*
 *://*.sidelinejerseys.com/*
+*://*.sidetableheim.com/*
 *://*.sidiaustria.com/*
 *://*.sidide.com/*
 *://*.sidifootwear.com/*
@@ -28368,6 +28499,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.slightsmeell.com/*
 *://*.slim-fitusmen.com/*
 *://*.slimcare.de/*
+*://*.slimcoffee.shop/*
 *://*.slimezu.store/*
 *://*.slimfit-sales.com/*
 *://*.slimmgummies.com/*
@@ -28476,7 +28608,6 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.sneaker-storeshop.com/*
 *://*.sneaker2020z.com/*
 *://*.sneakerfee.com/*
-*://*.sneakermood.eu/*
 *://*.sneakernews12.top/*
 *://*.sneakernews36.top/*
 *://*.sneakernews79.top/*
@@ -28616,6 +28747,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.solarspeichersysteme.com/*
 *://*.solartermin.de/*
 *://*.solarversorgung.com/*
+*://*.solarviiat.com/*
 *://*.solarwind-shop.com/*
 *://*.solaryn.de/*
 *://*.solarynix.de/*
@@ -28898,6 +29030,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.spielzeugneue.com/*
 *://*.spielzeugschmie.com/*
 *://*.spielzeugsde.com/*
+*://*.spielzeugserie.com/*
 *://*.spielzeugsport.com/*
 *://*.spikonig.de/*
 *://*.spilavizer.com/*
@@ -29039,6 +29172,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.sprinttosave.com/*
 *://*.spriteliving.com/*
 *://*.spruhfarbenprofi.com/*
+*://*.sps-personal.net/*
 *://*.spsfurntiure.com/*
 *://*.sptlego.de/*
 *://*.sptrmusag.com/*
@@ -29467,6 +29601,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.stowerdubaik.shop/*
 *://*.stoxdc.com/*
 *://*.stpremorques.com/*
+*://*.str-beratung.de/*
 *://*.strabenmotorrad.com/*
 *://*.strahlentier.de/*
 *://*.strahlerdeck.com/*
@@ -29510,6 +29645,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.stridepure.de/*
 *://*.striegel-k-containers.de/*
 *://*.strielkowski.com/*
+*://*.strikemira.digital/*
 *://*.strikerateca.com/*
 *://*.stringedharmony.com/*
 *://*.stripedshop.com/*
@@ -29642,6 +29778,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.stylevistaa.de/*
 *://*.stylewallworld.com/*
 *://*.stylewea.life/*
+*://*.stylezerano.com/*
 *://*.stylingprodukte24.com/*
 *://*.stylish-homeware.com/*
 *://*.stylishangelo.com/*
@@ -29753,6 +29890,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.sunlu--resin.com/*
 *://*.sunlu-filaments.com/*
 *://*.sunmorrison.com/*
+*://*.sunnenmoor.com/*
 *://*.sunnivaonline.shop/*
 *://*.sunniyis.de/*
 *://*.sunny-kids.de/*
@@ -30952,6 +31090,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.tienda-bicicleta.com/*
 *://*.tienda-pellets.com/*
 *://*.tienduhonduras.com/*
+*://*.tierbedarf-express.com/*
 *://*.tierbedarfshop.com/*
 *://*.tiere.at/*
 *://*.tierfriedhof-kamps.de/*
@@ -30965,6 +31104,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.tierrasales.de/*
 *://*.tiershopbillig.com/*
 *://*.tierwelthub.de/*
+*://*.tiffanybeleuchtung.at/*
 *://*.tiffanyblakeney.com/*
 *://*.tiffanydumant.com/*
 *://*.tightaccessories.com/*
@@ -31309,6 +31449,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.top-notchchicgeneral.com/*
 *://*.top-notchgear.com/*
 *://*.top-password.com/*
+*://*.top-personal.net/*
 *://*.top-sh-op.com/*
 *://*.top-sports-experts.com/*
 *://*.topado.shop/*
@@ -32032,17 +32173,20 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.ufixen.com/*
 *://*.ufolepbourgogne.org/*
 *://*.ugfxrl.shop/*
+*://*.ugg-online.com/*
 *://*.uggat.at/*
 *://*.uggonlineshop.com/*
 *://*.uggoutletosterreich.com/*
 *://*.uggsoutletosterreich.com/*
 *://*.uggukoutletfactory.com/*
+*://*.ugurlutreyler.com/*
 *://*.ugworldbest.com/*
 *://*.ugytxzel.shop/*
 *://*.uhaphazard.monster/*
 *://*.uhlenhuth.net/*
 *://*.uhlsportworld.shop/*
 *://*.uhnk-bw.de/*
+*://*.uhqxisqi.shop/*
 *://*.uhrbdesign.com/*
 *://*.uhren-beweger.at/*
 *://*.uhren-heinrich.com/*
@@ -32232,6 +32376,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.upgradeoutdoors.com/*
 *://*.upgradesportus.com/*
 *://*.upgradeussport.com/*
+*://*.upie.buzz/*
 *://*.uplements.de/*
 *://*.uplifeshop.com/*
 *://*.uplifttstar.com/*
@@ -32738,6 +32883,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.vast-spedition.com/*
 *://*.vaststore.shop/*
 *://*.vasubo.com/*
+*://*.vataminversand24.com/*
 *://*.vatan.at/*
 *://*.vatlab.cc/*
 *://*.vaude-de.com/*
@@ -33242,14 +33388,17 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.vitalvigoury.com/*
 *://*.vitamin-schmiede24.de/*
 *://*.vitaminedirekt.com/*
+*://*.vitaminversandonline.shop/*
 *://*.vitanado.com/*
 *://*.vitanourishhub.com/*
 *://*.vitarela.at/*
 *://*.vitawellshop.shop/*
 *://*.vitev.net/*
 *://*.vitkovice.net/*
+*://*.vitlane.shop/*
 *://*.vitosax-handel.de/*
 *://*.vitrado.global/*
+*://*.vitsend.com/*
 *://*.vittoriabike.com/*
 *://*.viv-club.com/*
 *://*.viva-maket.com/*
@@ -33267,6 +33416,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.vivar.ch/*
 *://*.vivaraisehome.com/*
 *://*.vivekmishrag.shop/*
+*://*.vivelan.de/*
 *://*.vivensowasserstaubsauger.de/*
 *://*.vivibo-kueche.de/*
 *://*.vividglowing.com/*
@@ -33494,6 +33644,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.vorindo.de/*
 *://*.vorisol.com/*
 *://*.voritude.com/*
+*://*.vorkeli.shop/*
 *://*.vorlaufigerverkauf.com/*
 *://*.vormans.de/*
 *://*.vornethpro.at/*
@@ -33706,6 +33857,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.warenmarkt24.com/*
 *://*.warenmax.com/*
 *://*.warenwelt-eu.com/*
+*://*.warenweltpro.com/*
 *://*.waresco.com/*
 *://*.waresfishingus.com/*
 *://*.waresmergechic.com/*
@@ -33999,6 +34151,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.wellensteynjackenoutlet.org/*
 *://*.welljddihco.com/*
 *://*.welllll.de/*
+*://*.wellmedshop.com/*
 *://*.wellmirrorca.com/*
 *://*.wellness-ostsee.com/*
 *://*.wellneswonder.com/*
@@ -34138,8 +34291,10 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.weteis.com/*
 *://*.wetopl.com/*
 *://*.wetryharde.com/*
+*://*.wetterjack.com/*
 *://*.wetting.de/*
 *://*.weuayshop.com/*
+*://*.wewin-consulting.de/*
 *://*.weyel-design.de/*
 *://*.weyfreight.com/*
 *://*.wf-schenning.de/*
@@ -34198,6 +34353,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.wibois.com/*
 *://*.wicherns.de/*
 *://*.wichmann-reifenversand.com/*
+*://*.wictive.de/*
 *://*.widdifulnet.com/*
 *://*.wide-avenue.net/*
 *://*.widelybedlinings.com/*
@@ -34284,7 +34440,6 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.willintter.shop/*
 *://*.willis-forum.at/*
 *://*.willistonforcestore.com/*
-*://*.willms-forsttechnik.de/*
 *://*.willmsshop.com/*
 *://*.willth.xyz/*
 *://*.willviewca.com/*
@@ -34423,6 +34578,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.wohnungdirekt.com/*
 *://*.wohnungen-wohnen.de/*
 *://*.wohnwagenshopping.com/*
+*://*.wohnwagenzubehor.com/*
 *://*.wohnweltplace.com/*
 *://*.wohnwerkos.de/*
 *://*.woin8.com/*
@@ -34521,6 +34677,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.woomann.com/*
 *://*.wordmasterj.com/*
 *://*.woridofsweets.store/*
+*://*.work-co.net/*
 *://*.work-vip.shop/*
 *://*.workclothesoff.shop/*
 *://*.workhomeoffice.de/*
@@ -34685,6 +34842,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.xdate69.de/*
 *://*.xdepolive.com/*
 *://*.xdoctizol.com/*
+*://*.xdoutsto.shop/*
 *://*.xellanederlandbv.com/*
 *://*.xenforts.com/*
 *://*.xeniapublicity.com/*
@@ -35361,6 +35519,7 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.zumarus.de/*
 *://*.zumwirt.at/*
 *://*.zundhutcheneuropa.com/*
+*://*.zuosex.com/*
 *://*.zupapasports.com/*
 *://*.zuperiu.de/*
 *://*.zuramo.de/*
@@ -35371,12 +35530,14 @@ homepage: https://github.com/particlelevel/uBlacklist-fake-shops-german
 *://*.zurusten.com/*
 *://*.zusellmk.click/*
 *://*.zuverlassigerkredit.com/*
+*://*.zvelonium.de/*
 *://*.zvfashions.com/*
 *://*.zvs-stark-saalfeld.de/*
 *://*.zwatch-italy.shop/*
 *://*.zwclsaablueashe.shop/*
 *://*.zwein-handel.de/*
 *://*.zweirad-handel.com/*
+*://*.zweiradzentrum.com/*
 *://*.zwerger-art.com/*
 *://*.zwergspitzpomeranian.com/*
 *://*.zwickl-frankfurt.de/*
